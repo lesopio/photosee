@@ -1,0 +1,45 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/photosee-core",
+    "crates/photosee-vlc",
+    "crates/photosee-plugin",
+    "crates/photosee-clip-plugin",
+    "src-tauri",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["PhotoSee"]
+license = "MIT"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1.11", features = ["v4"] }
+rusqlite = { version = "0.32", features = ["bundled", "modern_sqlite"] }
+r2d2 = "0.8"
+r2d2_sqlite = "0.25"
+rayon = "1.10"
+jwalk = "0.8"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "gif", "tiff", "bmp", "ico"] }
+fast_image_resize = { version = "5.0", features = ["image"] }
+imagesize = "0.13"
+kamadak-exif = "0.5"
+blake3 = "1.5"
+notify = "7.0"
+notify-debouncer-mini = "0.5"
+trash = "5.2"
+parking_lot = "0.12"
+crossbeam-channel = "0.5"
+libloading = "0.8"
+zip = "2.2"
+walkdir = "2.5"
+dirs = "5.0"
+tempfile = "3.14"

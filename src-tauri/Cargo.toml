@@ -1,0 +1,31 @@
+[package]
+name = "photosee"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "photosee_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.0", features = [] }
+
+[dependencies]
+tauri = { version = "2.2", features = ["tray-icon", "image-png"] }
+tauri-plugin-dialog = "2.2"
+tauri-plugin-single-instance = "2.2"
+photosee-core = { path = "../crates/photosee-core" }
+photosee-vlc = { path = "../crates/photosee-vlc" }
+photosee-plugin = { path = "../crates/photosee-plugin" }
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+parking_lot.workspace = true
+dirs.workspace = true
+chrono.workspace = true
+image.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+raw-window-handle = "0.6"

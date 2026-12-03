@@ -1,0 +1,19 @@
+[package]
+name = "photosee-plugin"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+photosee-core = { path = "../photosee-core" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+zip.workspace = true
+walkdir.workspace = true
+chrono.workspace = true
+image.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
